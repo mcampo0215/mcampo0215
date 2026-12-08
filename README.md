@@ -11,12 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="#good-software-starts-with-the-people-using-it">About</a> &nbsp; · &nbsp;
   <a href="#explore-the-projects">Project directory</a> &nbsp; · &nbsp;
   <a href="https://github.com/mcampo0215?tab=repositories">All repositories</a>
 </p>
-
-### Good software starts with the people using it.
 
 I'm **Matthew**, a software engineer and **M.S. Computer Science student at The City College of New York**. I build mobile and full-stack applications, with an interest in interfaces that feel intuitive and AI features that serve a clear purpose.
 
