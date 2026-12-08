@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.gif" width="100%" alt="Matthew Campoverde — Software Developer. Thoughtful interfaces. Useful software." />
+  <img src="assets/banner-clean.png" width="100%" alt="Matthew Campoverde" />
 </p>
 
 <p align="center">
@@ -21,10 +21,6 @@
 I'm **Matthew**, a software engineer and **M.S. Computer Science student at The City College of New York**. I build mobile and full-stack applications, with an interest in interfaces that feel intuitive and AI features that serve a clear purpose.
 
 I've delivered an iOS app used by business staff, collaborated on a wellness platform, and built personalized music recommendations. I also taught Java, Python, and JavaScript at **Lavner Education**—an experience that made me a more thoughtful technical communicator.
-
-<p>
-  <img src="assets/focus.png" width="100%" alt="My focus: Mobile experiences / Full-stack applications / Applied AI" />
-</p>
 
 <p><img src="assets/work-heading.png" width="100%" alt="Selected work" /></p>
 
