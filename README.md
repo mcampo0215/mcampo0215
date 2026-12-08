@@ -11,7 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="#explore-the-projects">Project directory</a> &nbsp; · &nbsp;
   <a href="https://github.com/mcampo0215?tab=repositories">All repositories</a>
 </p>
 
@@ -61,19 +60,6 @@ Built and deployed an application that generated weekly playlists for **30 users
 | **Web & mobile** | Next.js · React Native · Flutter · Expo · Tailwind CSS |
 | **Backend** | Node.js · FastAPI · Spring Boot |
 | **Data & tools** | PostgreSQL · MySQL · Firebase · Docker · Git |
-
-## Explore the projects
-
-<img src="docs/readme/hero.gif" alt="Animated connections between web, mobile, data, and ideas in Matthew's project collection" width="1040" />
-
-| Explore | Projects |
-| :--- | :--- |
-| **Mobile experiences** | [America's Travel](https://github.com/mcampo0215/Americas-Travel) · [LifeLens](https://github.com/mcampo0215/lifelens) · [Pawnder](https://github.com/mcampo0215/Pawnder_Frontend) |
-| **Full-stack experiments** | [AshleyAI Playlist](https://github.com/mcampo0215/AshleyAI-Playlist) · [User Authentication](https://github.com/mcampo0215/UserAuthentication) · [Penalty Kick Analyzer](https://github.com/mcampo0215/Penalty-Kick-Analyzer) |
-| **Data and algorithms** | [GameVault](https://github.com/mcampo0215/GameVault) · [NYC Mobility](https://github.com/mcampo0215/nyc-mobility-data-platform) · [Markov Chains](https://github.com/mcampo0215/MarkovChains) · [AlgoVisualization](https://github.com/mcampo0215/AlgoVisualization) |
-| **Small builds** | [Dice Roller](https://github.com/mcampo0215/dice_roller) · [Expense Tracker](https://github.com/mcampo0215/expense_tracker_app) · [Quiz App](https://github.com/mcampo0215/quiz_app) · [Karaoke Database](https://github.com/mcampo0215/karaoke_db) |
-
-Each repository documents its own implementation and current scope.
 
 ---
 
