@@ -20,33 +20,31 @@ I've delivered an iOS app used by business staff, collaborated on a wellness pla
 
 <p><img src="assets/work-heading.png" width="100%" alt="Selected work" /></p>
 
-<p><img src="assets/travel.gif" width="100%" alt="America’s Travel Express — animated airplane and sales chart. 80% less reporting time." /></p>
+### America's Travel Express
 
-Delivered a React Native iOS application adopted by staff to manage sales, inventory, and daily revenue. Built authentication and catalog retrieval with Firebase, persistent account-scoped local state, and automated PDF reporting.
+A React Native/Expo sales app for tracking inventory, sales, and daily revenue. Firebase handles sign-in and shared catalog access, while account-specific sales and stock data persist locally. Includes revenue history and PDF report export and sharing.
 
-**80% less reporting time** · Approximately **4 staff-hours saved per month**
+`React Native` `Expo` `TypeScript` `Firebase` `AsyncStorage`
 
-`React Native` `TypeScript` `Firebase` `React Context` `AsyncStorage`
+[Explore America's Travel Express →](https://github.com/mcampo0215/Americas-Travel)
 
 ---
 
-<p><a href="https://github.com/mcampo0215/lifelens"><img src="assets/lifelens.gif" width="100%" alt="LifeLens — animated heart and wellness signal. 70% higher engagement among 20 test users. View repository." /></a></p>
+<p><a href="https://github.com/mcampo0215/lifelens"><img src="https://raw.githubusercontent.com/mcampo0215/lifelens/main/docs/readme/lifelens-hero.gif" width="100%" alt="LifeLens wellness companion and MiniMe avatar. View repository." /></a></p>
 
-Collaborated with a five-person team on a full-stack wellness application. Developed DistilBERT emotion classification and integrated embedding-based retrieval with Weaviate to support relevant wellness guidance. A personalized avatar reflected users' moods and activity.
+A Flutter wellness companion that brings mood, sleep, symptom, and exercise check-ins together around a customizable MiniMe avatar. A FastAPI backend supports contextual chat, personal insights, and activity suggestions, with optional Gemini generation and Weaviate retrieval. Includes Firebase accounts, community features, and on-device ONNX models.
 
-**70% higher engagement** among **20 test users** after introducing the avatar.
-
-`Flutter` `FastAPI` `Firebase` `Weaviate` `DistilBERT`
+`Flutter` `FastAPI` `Firebase` `ONNX Runtime` `Gemini` `Weaviate`
 
 [Explore LifeLens →](https://github.com/mcampo0215/lifelens)
 
 ---
 
-<p><a href="https://github.com/mcampo0215/AshleyAI-Playlist"><img src="assets/playlist.gif" width="100%" alt="Playlist Generator — headphones with an animated equalizer. Weekly playlists for 30 users. View repository." /></a></p>
+<p><a href="https://github.com/mcampo0215/AshleyAI-Playlist"><img src="https://raw.githubusercontent.com/mcampo0215/AshleyAI-Playlist/main/docs/readme/hero.gif" width="100%" alt="AshleyAI Playlist: animated music illustration. View repository." /></a></p>
 
-Built and deployed an application that generated weekly playlists for **30 users** from their Apple Music listening histories. Integrated the Apple Music API with server-side developer-token handling and personalized recommendations of up to **30 tracks**.
+A Next.js Apple Music app for connecting an account, previewing the AshleyAI Weekly Mix, and refreshing it on demand. Server-side routes sign developer tokens and add up to 20 distinct tracks selected from 30 recently played tracks. The current demo keeps account state in memory.
 
-`TypeScript` `Node.js` `Apple Music API` `Vercel`
+`Next.js` `TypeScript` `MusicKit` `Apple Music API`
 
 [Explore Playlist Generator →](https://github.com/mcampo0215/AshleyAI-Playlist)
 
