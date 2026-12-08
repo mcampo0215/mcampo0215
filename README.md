@@ -75,20 +75,6 @@ Built and deployed an application that generated weekly playlists for **30 users
 
 Each repository documents its own implementation and current scope.
 
-<p><img src="assets/education-heading.png" width="100%" alt="Education and background" /></p>
-
-**City College of New York** — M.S., Computer Science · August 2026–Present  
-**New York Institute of Technology** — B.S., Computer Science · September 2022–May 2026
-
-<details>
-<summary>A little more about my background</summary>
-
-My coursework spans data structures and algorithms, algorithm analysis, database management, software engineering, web and mobile development, computer architecture, and discrete structures.
-
-At Lavner Education, I led project-based programming instruction and guided students through AI-powered projects using the OpenAI API. I enjoy making technical ideas easier to understand and turning feedback into better software.
-
-</details>
-
 ---
 
 <p align="center">
